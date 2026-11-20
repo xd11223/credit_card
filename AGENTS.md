@@ -1,6 +1,6 @@
 # Project instructions
 
-This repository is the durable project memory for a credit-card channel, merchant settlement, and multi-level agent commission system.
+This repository is the durable project memory for a credit-card channel, merchant settlement, and single-level agent commission system (headquarters and directly affiliated agents).
 
 ## Continuity protocol
 
