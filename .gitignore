@@ -32,3 +32,6 @@ downloads/
 *.csv
 *.xlsx
 
+
+# local render output
+tmp/
